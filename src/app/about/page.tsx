@@ -1,0 +1,5 @@
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "About Us", description: "Discover Royal Journey Events Management and our approach to event planning in the UAE." };
+export default function AboutPage() {
+  return <section className="section-pad min-h-[70vh] pt-40"><div className="container max-w-4xl"><p className="eyebrow">About Royal Journey</p><div className="gold-rule" /><h1 className="section-title">Events with imagination, planning with purpose.</h1><p className="mt-8 max-w-2xl text-lg leading-8 text-[#625e56]">Royal Journey Events Management creates tailored event experiences for businesses, brands, families and individuals. Our affordable-luxury approach pairs thoughtful creative direction with flexible planning and coordinated delivery.</p><p className="mt-6 max-w-2xl leading-8 text-[#625e56]">Add the company’s approved story, founding details, team profiles, trade licence information and verified credentials here before launch. Do not publish unverified claims.</p></div></section>;
+}
